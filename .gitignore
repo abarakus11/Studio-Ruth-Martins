@@ -1,0 +1,10 @@
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Imagens fonte (já embutidas no HTML)
+WhatsApp Image*.jpeg
+
+# Cópia local com espaço no nome (versão publicada é index.html)
+ruth martins.html
